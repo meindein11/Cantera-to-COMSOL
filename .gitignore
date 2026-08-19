@@ -1,0 +1,6 @@
+# Regenerated every time the pipeline runs - not source of truth
+comsol_state.json
+cantera_result.json
+cantera_result_for_comsol.csv
+__pycache__/
+*.pyc
